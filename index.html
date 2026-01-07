@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL&Nİ PDF Tool - Profesyonel PDF İşlemleri</title>
+    <meta name="description"
+        content="Ücretsiz online PDF düzenleme, birleştirme, ayırma, dönüştürme ve daha fazlası. Tüm işlemler tarayıcınızda gerçekleşir.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-file-pdf"></i>
+                <span>AL&Nİ <span class="highlight">PDF</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#tools" class="nav-link">Araçlar</a>
+                <a href="#features" class="nav-link">Özellikler</a>
+                <a href="#about" class="nav-link">Hakkında</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-alt"></i>
+                <span>%100 Güvenli - Tüm işlemler tarayıcınızda</span>
+            </div>
+            <h1>PDF İşlemleriniz İçin<br><span class="gradient-text">Tek Adres</span></h1>
+            <p class="hero-description">
+                Birleştirin, ayırın, dönüştürün, sıkıştırın ve daha fazlası.
+                Tüm PDF araçları tek bir yerde, ücretsiz ve güvenli.
+            </p>
+            <div class="hero-buttons">
+                <a href="#tools" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i>
+                    Araçları Keşfet
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i>
+                    Nasıl Çalışır?
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">PDF Aracı</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Ücretsiz Kullanım</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Sunucu Yüklemesi</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="pdf-preview-card">
+                <div class="pdf-header">
+                    <div class="pdf-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="pdf-title">document.pdf</span>
+                </div>
+                <div class="pdf-body">
+                    <div class="pdf-page"></div>
+                    <div class="pdf-page"></div>
+                    <div class="pdf-page"></div>
+                </div>
+                <div class="pdf-actions">
+                    <i class="fas fa-object-group"></i>
+                    <i class="fas fa-cut"></i>
+                    <i class="fas fa-compress"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Araçlar</span>
+                <h2>Tüm PDF İhtiyaçlarınız İçin</h2>
+                <p>Profesyonel PDF düzenleme araçları ile dosyalarınızı kolayca yönetin</p>
+            </div>
+
+            <!-- Tool Categories -->
+            <div class="tool-categories">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-th-large"></i> Tümü
+                </button>
+                <button class="category-btn" data-category="edit">
+                    <i class="fas fa-edit"></i> Düzenleme
+                </button>
+                <button class="category-btn" data-category="convert">
+                    <i class="fas fa-exchange-alt"></i> Dönüştürme
+                </button>
+                <button class="category-btn" data-category="optimize">
+                    <i class="fas fa-compress-arrows-alt"></i> Optimizasyon
+                </button>
+                <button class="category-btn" data-category="security">
+                    <i class="fas fa-lock"></i> Güvenlik
+                </button>
+                <button class="category-btn" data-category="visual">
+                    <i class="fas fa-palette"></i> Görsel
+                </button>
+            </div>
+
+            <!-- Tools Grid -->
+            <div class="tools-grid">
+                <!-- Düzenleme Araçları -->
+                <div class="tool-card" data-category="edit" data-tool="merge">
+                    <div class="tool-icon">
+                        <i class="fas fa-object-group"></i>
+                    </div>
+                    <h3>PDF Birleştir</h3>
+                    <p>Birden fazla PDF dosyasını tek bir dosyada birleştirin</p>
+                    <span class="tool-badge">Popüler</span>
+                </div>
+
+                <div class="tool-card" data-category="edit" data-tool="split">
+                    <div class="tool-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>PDF Ayır</h3>
+                    <p>PDF dosyanızdan belirli sayfaları ayırın</p>
+                </div>
+
+                <div class="tool-card" data-category="edit" data-tool="remove">
+                    <div class="tool-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>Sayfa Kaldır</h3>
+                    <p>İstemediğiniz sayfaları PDF'den silin</p>
+                </div>
+
+                <div class="tool-card" data-category="edit" data-tool="organize">
+                    <div class="tool-icon">
+                        <i class="fas fa-sort"></i>
+                    </div>
+                    <h3>Sayfaları Düzenle</h3>
+                    <p>Sürükle-bırak ile sayfa sırasını değiştirin</p>
+                </div>
+
+                <!-- Dönüştürme Araçları -->
+                <div class="tool-card" data-category="convert" data-tool="pdf-to-word">
+                    <div class="tool-icon icon-word">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>PDF → Word</h3>
+                    <p>PDF'i düzenlenebilir Word belgesine çevirin</p>
+                    <span class="tool-badge hot">Çok Kullanılan</span>
+                </div>
+
+                <div class="tool-card" data-category="convert" data-tool="pdf-to-excel">
+                    <div class="tool-icon icon-excel">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>PDF → Excel</h3>
+                    <p>PDF tablolarını Excel formatına aktarın</p>
+                </div>
+
+                <div class="tool-card" data-category="convert" data-tool="pdf-to-ppt">
+                    <div class="tool-icon icon-ppt">
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                    <h3>PDF → PowerPoint</h3>
+                    <p>PDF'i sunum dosyasına dönüştürün</p>
+                </div>
+
+                <div class="tool-card" data-category="convert" data-tool="pdf-to-jpg">
+                    <div class="tool-icon icon-jpg">
+                        <i class="fas fa-file-image"></i>
+                    </div>
+                    <h3>PDF → JPG</h3>
+                    <p>Her sayfayı ayrı resim olarak kaydedin</p>
+                </div>
+
+                <div class="tool-card" data-category="convert" data-tool="word-to-pdf">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Word → PDF</h3>
+                    <p>Word belgelerini PDF'e çevirin</p>
+                </div>
+
+                <div class="tool-card" data-category="convert" data-tool="jpg-to-pdf">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>JPG → PDF</h3>
+                    <p>Resimlerinizi PDF dosyasına dönüştürün</p>
+                </div>
+
+                <!-- Optimizasyon Araçları -->
+                <div class="tool-card" data-category="optimize" data-tool="compress">
+                    <div class="tool-icon icon-compress">
+                        <i class="fas fa-compress"></i>
+                    </div>
+                    <h3>PDF Sıkıştır</h3>
+                    <p>Dosya boyutunu kaliteden ödün vermeden küçültün</p>
+                    <span class="tool-badge">Popüler</span>
+                </div>
+
+                <div class="tool-card" data-category="optimize" data-tool="repair">
+                    <div class="tool-icon icon-repair">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>PDF Onar</h3>
+                    <p>Bozuk PDF dosyalarını tamir edin</p>
+                </div>
+
+                <!-- Güvenlik Araçları -->
+                <div class="tool-card" data-category="security" data-tool="encrypt">
+                    <div class="tool-icon icon-security">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>PDF Şifrele</h3>
+                    <p>PDF'inizi şifre ile koruyun</p>
+                </div>
+
+                <div class="tool-card" data-category="security" data-tool="unlock">
+                    <div class="tool-icon icon-security">
+                        <i class="fas fa-unlock"></i>
+                    </div>
+                    <h3>Şifre Kaldır</h3>
+                    <p>Bilinen şifreyi kaldırarak erişimi kolaylaştırın</p>
+                </div>
+
+                <div class="tool-card" data-category="security" data-tool="sign">
+                    <div class="tool-icon icon-security">
+                        <i class="fas fa-signature"></i>
+                    </div>
+                    <h3>PDF İmzala</h3>
+                    <p>Elektronik imzanızı ekleyin</p>
+                </div>
+
+                <!-- Görsel Araçlar -->
+                <div class="tool-card" data-category="visual" data-tool="page-numbers">
+                    <div class="tool-icon icon-visual">
+                        <i class="fas fa-list-ol"></i>
+                    </div>
+                    <h3>Sayfa Numarası</h3>
+                    <p>Sayfalara otomatik numara ekleyin</p>
+                </div>
+
+                <div class="tool-card" data-category="visual" data-tool="watermark">
+                    <div class="tool-icon icon-visual">
+                        <i class="fas fa-copyright"></i>
+                    </div>
+                    <h3>Filigran Ekle</h3>
+                    <p>Yazı veya logo filigranı ekleyin</p>
+                </div>
+
+                <div class="tool-card" data-category="visual" data-tool="rotate">
+                    <div class="tool-icon icon-visual">
+                        <i class="fas fa-redo"></i>
+                    </div>
+                    <h3>Sayfa Döndür</h3>
+                    <p>Yan taranmış sayfaları düzeltin</p>
+                </div>
+
+                <!-- OCR -->
+                <div class="tool-card" data-category="convert" data-tool="ocr">
+                    <div class="tool-icon icon-ocr">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>OCR - Metin Tanıma</h3>
+                    <p>Taranmış PDF'leri metin olarak tanıyın</p>
+                    <span class="tool-badge premium">Gelişmiş</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Özellikler</span>
+                <h2>Neden AL&Nİ PDF?</h2>
+                <p>Güvenli, hızlı ve ücretsiz PDF işlemleri</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>%100 Güvenli</h3>
+                    <p>Tüm işlemler tarayıcınızda gerçekleşir. Dosyalarınız asla sunucuya yüklenmez.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Süper Hızlı</h3>
+                    <p>Modern tarayıcı teknolojileri ile anında sonuç alın.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Sınırsız Kullanım</h3>
+                    <p>Dosya boyutu veya işlem sayısı sınırı yok.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Her Cihazda</h3>
+                    <p>Masaüstü, tablet veya mobilde sorunsuz çalışır.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Modal -->
+    <div class="modal-overlay" id="toolModal">
+        <div class="modal">
+            <button class="modal-close" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="modal-header">
+                <div class="modal-icon" id="modalIcon">
+                    <i class="fas fa-file-pdf"></i>
+                </div>
+                <h2 id="modalTitle">PDF Aracı</h2>
+                <p id="modalDescription">Açıklama</p>
+            </div>
+
+            <div class="modal-body">
+                <!-- Drop Zone -->
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-zone-content">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Dosyalarınızı Sürükleyip Bırakın</h3>
+                        <p>veya dosya seçmek için tıklayın</p>
+                        <input type="file" id="fileInput" multiple
+                            accept=".pdf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx,.ppt,.pptx" hidden>
+                        <button class="btn btn-primary btn-upload">
+                            <i class="fas fa-folder-open"></i>
+                            Dosya Seç
+                        </button>
+                    </div>
+                </div>
+
+                <!-- File List -->
+                <div class="file-list" id="fileList"></div>
+
+                <!-- Tool Options -->
+                <div class="tool-options" id="toolOptions">
+                    <!-- Options will be dynamically inserted based on tool type -->
+                </div>
+
+                <!-- Progress -->
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">İşleniyor...</p>
+                </div>
+
+                <!-- Result -->
+                <div class="result-container" id="resultContainer">
+                    <div class="result-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>İşlem Tamamlandı!</h3>
+                    <button class="btn btn-primary btn-download" id="downloadBtn">
+                        <i class="fas fa-download"></i>
+                        İndir
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">Hakkında</span>
+                    <h2>Gizliliğiniz Bizim İçin Önemli</h2>
+                    <p>
+                        AL&Nİ PDF, tüm PDF işlemlerini doğrudan tarayıcınızda gerçekleştirir.
+                        Bu, dosyalarınızın asla internet üzerinden sunuculara gönderilmediği anlamına gelir.
+                    </p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Dosyalar cihazınızdan çıkmaz</li>
+                        <li><i class="fas fa-check"></i> Sunucu yüklemesi yok</li>
+                        <li><i class="fas fa-check"></i> Veri toplanmaz</li>
+                        <li><i class="fas fa-check"></i> Tamamen ücretsiz</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <div class="security-animation">
+                        <div class="lock-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <div class="orbit"></div>
+                        <div class="orbit orbit-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-file-pdf"></i>
+                        <span>AL&Nİ <span class="highlight">PDF</span></span>
+                    </a>
+                    <p>Tüm PDF ihtiyaçlarınız için güvenli ve ücretsiz araçlar.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Araçlar</h4>
+                    <a href="#" data-tool="merge">PDF Birleştir</a>
+                    <a href="#" data-tool="split">PDF Ayır</a>
+                    <a href="#" data-tool="compress">PDF Sıkıştır</a>
+                    <a href="#" data-tool="pdf-to-word">PDF → Word</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Şirket</h4>
+                    <a href="#about">Hakkında</a>
+                    <a href="#features">Özellikler</a>
+                    <a href="#">Gizlilik Politikası</a>
+                    <a href="#">İletişim</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 AL&Nİ PDF Tool. Tüm hakları saklıdır.</p>
+                <p>Made with <i class="fas fa-heart"></i> in Turkey</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
